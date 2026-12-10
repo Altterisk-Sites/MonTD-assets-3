@@ -1,0 +1,917 @@
+
+ch_10327.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff/BD_Eff_Flash
+  rotate: false
+  xy: 254, 883
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+Eff/Eff_Flash
+  rotate: false
+  xy: 254, 883
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+Eff/BD_Eff_Lit
+  rotate: false
+  xy: 466, 645
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+Eff/Eff_074
+  rotate: false
+  xy: 165, 128
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/Eff_Ring_Flash
+  rotate: false
+  xy: 165, 128
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/Eff_076
+  rotate: false
+  xy: 526, 885
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+Eff/Eff_Impact
+  rotate: false
+  xy: 124, 894
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/Eff_Impact_horizon
+  rotate: false
+  xy: 623, 958
+  size: 128, 64
+  orig: 128, 64
+  offset: 0, 0
+  index: -1
+Eff/Eff_Kira
+  rotate: false
+  xy: 2, 242
+  size: 146, 145
+  orig: 146, 145
+  offset: 0, 0
+  index: -1
+Eff/Eff_SunBurst
+  rotate: false
+  xy: 124, 764
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/Eff_Weapon
+  rotate: false
+  xy: 2, 558
+  size: 120, 231
+  orig: 120, 231
+  offset: 0, 0
+  index: -1
+Eff/Eff_magic_burst_B
+  rotate: false
+  xy: 324, 860
+  size: 111, 68
+  orig: 111, 68
+  offset: 0, 0
+  index: -1
+Eff/Eff_magic_burst_F
+  rotate: false
+  xy: 321, 792
+  size: 114, 66
+  orig: 114, 66
+  offset: 0, 0
+  index: -1
+Eff/Eff_ring01
+  rotate: false
+  xy: 254, 763
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Eff/eff_flame1
+  rotate: false
+  xy: 124, 634
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/eff_flame2
+  rotate: false
+  xy: 181, 430
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/eff_flame3
+  rotate: false
+  xy: 219, 259
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/eff_flame4
+  rotate: false
+  xy: 295, 129
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff/ring
+  rotate: false
+  xy: 254, 953
+  size: 69, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+Loli_BC_Hair
+  rotate: false
+  xy: 2, 111
+  size: 91, 129
+  orig: 91, 129
+  offset: 0, 0
+  index: -1
+Loli_BC_Hair_PT
+  rotate: false
+  xy: 2, 389
+  size: 103, 167
+  orig: 103, 167
+  offset: 0, 0
+  index: -1
+Loli_BL_Hair
+  rotate: false
+  xy: 95, 111
+  size: 68, 129
+  orig: 68, 129
+  offset: 0, 0
+  index: -1
+Loli_BL_Hair_TT
+  rotate: false
+  xy: 107, 418
+  size: 72, 138
+  orig: 72, 138
+  offset: 0, 0
+  index: -1
+Loli_BR_Hair_TT
+  rotate: false
+  xy: 107, 418
+  size: 72, 138
+  orig: 72, 138
+  offset: 0, 0
+  index: -1
+Loli_LF_Hair_TT
+  rotate: false
+  xy: 107, 418
+  size: 72, 138
+  orig: 72, 138
+  offset: 0, 0
+  index: -1
+Loli_RF_Hair_TT
+  rotate: false
+  xy: 107, 418
+  size: 72, 138
+  orig: 72, 138
+  offset: 0, 0
+  index: -1
+Loli_BL_Skirt
+  rotate: false
+  xy: 330, 563
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+Loli_BR_Skirt
+  rotate: false
+  xy: 330, 563
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+Loli_L_Skirt
+  rotate: false
+  xy: 330, 563
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+Loli_R_Skirt
+  rotate: false
+  xy: 330, 563
+  size: 61, 71
+  orig: 61, 71
+  offset: 0, 0
+  index: -1
+Loli_BR_Hair
+  rotate: false
+  xy: 150, 258
+  size: 67, 129
+  orig: 67, 129
+  offset: 0, 0
+  index: -1
+Loli_B_Cap
+  rotate: false
+  xy: 211, 2
+  size: 117, 124
+  orig: 117, 124
+  offset: 0, 0
+  index: -1
+Loli_B_Mant
+  rotate: false
+  xy: 487, 32
+  size: 124, 95
+  orig: 124, 95
+  offset: 0, 0
+  index: -1
+Loli_B_Neck
+  rotate: false
+  xy: 439, 443
+  size: 60, 58
+  orig: 60, 58
+  offset: 0, 0
+  index: -1
+Loli_B_Skirt
+  rotate: false
+  xy: 242, 561
+  size: 86, 71
+  orig: 86, 71
+  offset: 0, 0
+  index: -1
+Loli_C_Skirt
+  rotate: false
+  xy: 242, 561
+  size: 86, 71
+  orig: 86, 71
+  offset: 0, 0
+  index: -1
+Loli_Body
+  rotate: false
+  xy: 124, 560
+  size: 57, 72
+  orig: 57, 72
+  offset: 0, 0
+  index: -1
+Loli_Breast
+  rotate: false
+  xy: 471, 680
+  size: 53, 31
+  orig: 53, 31
+  offset: 0, 0
+  index: -1
+Loli_Cap
+  rotate: false
+  xy: 330, 3
+  size: 117, 124
+  orig: 117, 124
+  offset: 0, 0
+  index: -1
+Loli_En_Arrow
+  rotate: false
+  xy: 449, 28
+  size: 36, 99
+  orig: 36, 99
+  offset: 0, 0
+  index: -1
+Loli_En_B_Belt
+  rotate: false
+  xy: 358, 637
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+Loli_En_FL_Hleg
+  rotate: false
+  xy: 531, 835
+  size: 38, 48
+  orig: 38, 48
+  offset: 0, 0
+  index: -1
+Loli_En_F_Belt
+  rotate: false
+  xy: 399, 637
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+Loli_En_Hairband
+  rotate: false
+  xy: 508, 713
+  size: 28, 18
+  orig: 28, 18
+  offset: 0, 0
+  index: -1
+Loli_En_L_Hair
+  rotate: false
+  xy: 503, 587
+  size: 41, 58
+  orig: 41, 58
+  offset: 0, 0
+  index: -1
+Loli_En_L_skirt
+  rotate: false
+  xy: 240, 389
+  size: 25, 39
+  orig: 25, 39
+  offset: 0, 0
+  index: -1
+Loli_En_Neck_Ribbon
+  rotate: false
+  xy: 538, 715
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_BL_Leg
+  rotate: false
+  xy: 481, 833
+  size: 23, 36
+  orig: 23, 36
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_BR_Leg
+  rotate: false
+  xy: 347, 389
+  size: 27, 42
+  orig: 27, 42
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_Body
+  rotate: false
+  xy: 292, 636
+  size: 64, 40
+  orig: 64, 40
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_FL_Leg
+  rotate: false
+  xy: 500, 647
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_FR_Leg
+  rotate: false
+  xy: 440, 644
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_Head
+  rotate: false
+  xy: 611, 835
+  size: 50, 53
+  orig: 50, 53
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_L_Wing
+  rotate: false
+  xy: 648, 897
+  size: 39, 59
+  orig: 39, 59
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_R_Wing
+  rotate: false
+  xy: 254, 829
+  size: 65, 52
+  orig: 65, 52
+  offset: 0, 0
+  index: -1
+Loli_En_Pet1_Tail
+  rotate: false
+  xy: 520, 803
+  size: 35, 30
+  orig: 35, 30
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_BL_Leg
+  rotate: false
+  xy: 506, 835
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_BR_Leg
+  rotate: false
+  xy: 567, 191
+  size: 29, 43
+  orig: 29, 43
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_Body
+  rotate: false
+  xy: 376, 390
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_FL_Leg
+  rotate: false
+  xy: 526, 680
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_FR_Leg
+  rotate: false
+  xy: 491, 797
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_Head
+  rotate: false
+  xy: 582, 890
+  size: 64, 59
+  orig: 64, 59
+  offset: 0, 0
+  index: -1
+Loli_En_Pet2_Tail
+  rotate: false
+  xy: 426, 679
+  size: 43, 32
+  orig: 43, 32
+  offset: 0, 0
+  index: -1
+Loli_En_R_Hair
+  rotate: false
+  xy: 451, 579
+  size: 50, 63
+  orig: 50, 63
+  offset: 0, 0
+  index: -1
+Loli_En_R_Ornament
+  rotate: false
+  xy: 562, 391
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+Loli_En_R_Ribbon
+  rotate: false
+  xy: 531, 131
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+Loli_En_R_Shoulder
+  rotate: false
+  xy: 209, 389
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+Loli_En_R_Skirt
+  rotate: false
+  xy: 254, 635
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+Loli_En_R_String
+  rotate: false
+  xy: 491, 2
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+Loli_En_Ring
+  rotate: false
+  xy: 2, 2
+  size: 105, 107
+  orig: 105, 107
+  offset: 0, 0
+  index: -1
+Loli_Eye1
+  rotate: false
+  xy: 425, 129
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye2
+  rotate: false
+  xy: 478, 129
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye3
+  rotate: false
+  xy: 320, 764
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye4
+  rotate: false
+  xy: 373, 764
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye5
+  rotate: false
+  xy: 557, 807
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye6
+  rotate: false
+  xy: 610, 807
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye7
+  rotate: false
+  xy: 529, 652
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eye8
+  rotate: false
+  xy: 527, 158
+  size: 51, 26
+  orig: 51, 26
+  offset: 0, 0
+  index: -1
+Loli_Eyebrow1
+  rotate: false
+  xy: 107, 389
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+Loli_Eyebrow2
+  rotate: false
+  xy: 158, 389
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+Loli_Eyebrow3
+  rotate: false
+  xy: 521, 3
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+Loli_Eyebrow4
+  rotate: false
+  xy: 572, 3
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+Loli_F_Body
+  rotate: false
+  xy: 183, 560
+  size: 57, 72
+  orig: 57, 72
+  offset: 0, 0
+  index: -1
+Loli_F_Hair
+  rotate: false
+  xy: 109, 4
+  size: 100, 105
+  orig: 100, 105
+  offset: 0, 0
+  index: -1
+Loli_F_Skirt
+  rotate: false
+  xy: 531, 951
+  size: 86, 71
+  orig: 86, 71
+  offset: 0, 0
+  index: -1
+Loli_Glasses
+  rotate: false
+  xy: 426, 713
+  size: 80, 77
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+Loli_Head
+  rotate: false
+  xy: 349, 264
+  size: 130, 123
+  orig: 130, 123
+  offset: 0, 0
+  index: -1
+Loli_L_Arm1
+  rotate: false
+  xy: 439, 391
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Arm2
+  rotate: false
+  xy: 559, 681
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Arm3
+  rotate: false
+  xy: 481, 339
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Arm4
+  rotate: false
+  xy: 482, 391
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Ear
+  rotate: false
+  xy: 481, 959
+  size: 47, 63
+  orig: 47, 63
+  offset: 0, 0
+  index: -1
+Loli_L_Elbow
+  rotate: false
+  xy: 267, 390
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+Loli_L_Hair
+  rotate: false
+  xy: 439, 936
+  size: 40, 86
+  orig: 40, 86
+  offset: 0, 0
+  index: -1
+Loli_L_Harm
+  rotate: false
+  xy: 439, 884
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Hleg
+  rotate: false
+  xy: 571, 835
+  size: 38, 48
+  orig: 38, 48
+  offset: 0, 0
+  index: -1
+Loli_L_Kemomimi
+  rotate: false
+  xy: 425, 157
+  size: 100, 105
+  orig: 100, 105
+  offset: 0, 0
+  index: -1
+Loli_R_Kemomimi
+  rotate: false
+  xy: 425, 157
+  size: 100, 105
+  orig: 100, 105
+  offset: 0, 0
+  index: -1
+Loli_L_Knee
+  rotate: false
+  xy: 525, 415
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+Loli_L_Leg
+  rotate: false
+  xy: 437, 793
+  size: 25, 37
+  orig: 25, 37
+  offset: 0, 0
+  index: -1
+Loli_L_Shoulder
+  rotate: false
+  xy: 562, 416
+  size: 39, 49
+  orig: 39, 49
+  offset: 0, 0
+  index: -1
+Loli_L_Sleeve
+  rotate: false
+  xy: 439, 503
+  size: 43, 64
+  orig: 43, 64
+  offset: 0, 0
+  index: -1
+Loli_R_Sleeve
+  rotate: false
+  xy: 439, 503
+  size: 43, 64
+  orig: 43, 64
+  offset: 0, 0
+  index: -1
+Loli_L_Wing
+  rotate: false
+  xy: 254, 678
+  size: 84, 83
+  orig: 84, 83
+  offset: 0, 0
+  index: -1
+Loli_Mouth1
+  rotate: false
+  xy: 449, 2
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth2
+  rotate: false
+  xy: 556, 132
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth3
+  rotate: false
+  xy: 580, 165
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth4
+  rotate: false
+  xy: 598, 139
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth5
+  rotate: false
+  xy: 567, 365
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth6
+  rotate: false
+  xy: 567, 339
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth7
+  rotate: false
+  xy: 567, 313
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Mouth8
+  rotate: false
+  xy: 567, 287
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+Loli_Neck
+  rotate: false
+  xy: 484, 519
+  size: 60, 58
+  orig: 60, 58
+  offset: 0, 0
+  index: -1
+Loli_R_Arm1
+  rotate: false
+  xy: 481, 287
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Arm2
+  rotate: false
+  xy: 501, 467
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Arm3
+  rotate: false
+  xy: 524, 339
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Arm4
+  rotate: false
+  xy: 524, 287
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Ear
+  rotate: false
+  xy: 393, 569
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+Loli_R_Elbow
+  rotate: false
+  xy: 307, 390
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+Loli_R_Hair
+  rotate: false
+  xy: 481, 871
+  size: 43, 86
+  orig: 43, 86
+  offset: 0, 0
+  index: -1
+Loli_R_Harm
+  rotate: false
+  xy: 439, 832
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Hleg
+  rotate: false
+  xy: 527, 186
+  size: 38, 48
+  orig: 38, 48
+  offset: 0, 0
+  index: -1
+Loli_R_Knee
+  rotate: false
+  xy: 544, 467
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+Loli_R_Leg
+  rotate: false
+  xy: 464, 793
+  size: 25, 37
+  orig: 25, 37
+  offset: 0, 0
+  index: -1
+Loli_R_Shoulder
+  rotate: false
+  xy: 527, 236
+  size: 39, 49
+  orig: 39, 49
+  offset: 0, 0
+  index: -1
+Loli_R_Wing
+  rotate: false
+  xy: 340, 679
+  size: 84, 83
+  orig: 84, 83
+  offset: 0, 0
+  index: -1
+Loli_Shadow
+  rotate: false
+  xy: 508, 733
+  size: 121, 62
+  orig: 121, 62
+  offset: 0, 0
+  index: -1
+Loli_T_Hair
+  rotate: false
+  xy: 330, 930
+  size: 105, 92
+  orig: 105, 92
+  offset: 0, 0
+  index: -1
+Loli_Tail
+  rotate: false
+  xy: 311, 433
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+Loli_Weapon
+  rotate: false
+  xy: 2, 791
+  size: 120, 231
+  orig: 120, 231
+  offset: 0, 0
+  index: -1

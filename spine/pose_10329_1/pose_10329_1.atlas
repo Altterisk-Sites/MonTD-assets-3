@@ -1,0 +1,280 @@
+
+pose_10329_1.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 129
+  size: 1267, 1678
+  orig: 1267, 1678
+  offset: 0, 0
+  index: -1
+Cheek8
+  rotate: false
+  xy: 720, 64
+  size: 145, 63
+  orig: 145, 63
+  offset: 0, 0
+  index: -1
+Cheek9
+  rotate: false
+  xy: 720, 64
+  size: 145, 63
+  orig: 145, 63
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 2, 53
+  size: 178, 74
+  orig: 178, 74
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 867, 65
+  size: 170, 62
+  orig: 170, 62
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 542, 57
+  size: 176, 70
+  orig: 176, 70
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 542, 57
+  size: 176, 70
+  orig: 176, 70
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 542, 57
+  size: 176, 70
+  orig: 176, 70
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 542, 57
+  size: 176, 70
+  orig: 176, 70
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 182, 53
+  size: 178, 74
+  orig: 178, 74
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 182, 53
+  size: 178, 74
+  orig: 178, 74
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1039, 67
+  size: 165, 60
+  orig: 165, 60
+  offset: 0, 0
+  index: -1
+Eye12
+  rotate: false
+  xy: 1039, 67
+  size: 165, 60
+  orig: 165, 60
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 362, 53
+  size: 178, 74
+  orig: 178, 74
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 362, 53
+  size: 178, 74
+  orig: 178, 74
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 542, 10
+  size: 148, 45
+  orig: 148, 45
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 542, 10
+  size: 148, 45
+  orig: 148, 45
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 542, 10
+  size: 148, 45
+  orig: 148, 45
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 763, 2
+  size: 145, 47
+  orig: 145, 47
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 2, 11
+  size: 146, 40
+  orig: 146, 40
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 2, 11
+  size: 146, 40
+  orig: 146, 40
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 1060, 8
+  size: 144, 41
+  orig: 144, 41
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 1206, 27
+  size: 149, 47
+  orig: 149, 47
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 1206, 76
+  size: 148, 51
+  orig: 148, 51
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 910, 8
+  size: 148, 41
+  orig: 148, 41
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 718, 33
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+Mouth2
+  rotate: false
+  xy: 763, 52
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+Mouth3
+  rotate: false
+  xy: 692, 36
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+Mouth9
+  rotate: false
+  xy: 692, 36
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+Mouth4
+  rotate: false
+  xy: 720, 48
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+Mouth5
+  rotate: false
+  xy: 867, 51
+  size: 26, 12
+  orig: 26, 12
+  offset: 0, 0
+  index: -1
+Mouth6
+  rotate: false
+  xy: 1039, 51
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+Mouth8
+  rotate: false
+  xy: 1039, 51
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+Mouth7
+  rotate: false
+  xy: 692, 28
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+Mouth10
+  rotate: false
+  xy: 692, 28
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 708, 29
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+Sweat5
+  rotate: false
+  xy: 747, 47
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+Sweat6
+  rotate: false
+  xy: 747, 47
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+Sweat9
+  rotate: false
+  xy: 747, 47
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1

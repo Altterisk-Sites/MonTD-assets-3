@@ -1,0 +1,273 @@
+
+pose_10274_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 451
+  size: 1686, 1595
+  orig: 1686, 1595
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1812, 1169
+  size: 234, 69
+  orig: 234, 69
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 1690, 1681
+  size: 230, 90
+  orig: 230, 90
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 1690, 1394
+  size: 229, 68
+  orig: 229, 68
+  offset: 0, 0
+  index: -1
+Eye12
+  rotate: false
+  xy: 1690, 875
+  size: 229, 67
+  orig: 229, 67
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1690, 1607
+  size: 230, 72
+  orig: 230, 72
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 1812, 1099
+  size: 232, 68
+  orig: 232, 68
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1690, 1464
+  size: 229, 69
+  orig: 229, 69
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 1690, 1535
+  size: 229, 70
+  orig: 229, 70
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 1690, 1324
+  size: 228, 68
+  orig: 228, 68
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 1799, 1012
+  size: 236, 85
+  orig: 236, 85
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 1690, 808
+  size: 229, 65
+  orig: 229, 65
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 1690, 944
+  size: 239, 66
+  orig: 239, 66
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 1920, 1326
+  size: 120, 44
+  orig: 120, 44
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 1921, 901
+  size: 124, 41
+  orig: 124, 41
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 1921, 858
+  size: 120, 41
+  orig: 120, 41
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 1921, 816
+  size: 120, 40
+  orig: 120, 40
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 1920, 1280
+  size: 120, 44
+  orig: 120, 44
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 1921, 1372
+  size: 120, 45
+  orig: 120, 45
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 1921, 776
+  size: 120, 38
+  orig: 120, 38
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 1690, 1217
+  size: 120, 44
+  orig: 120, 44
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 1838, 736
+  size: 120, 38
+  orig: 120, 38
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 1690, 1126
+  size: 120, 43
+  orig: 120, 43
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 1921, 1469
+  size: 107, 54
+  orig: 107, 54
+  offset: 0, 0
+  index: -1
+Mouth10
+  rotate: false
+  xy: 1690, 1171
+  size: 119, 44
+  orig: 119, 44
+  offset: 0, 0
+  index: -1
+Mouth2
+  rotate: false
+  xy: 1922, 1671
+  size: 115, 100
+  orig: 115, 100
+  offset: 0, 0
+  index: -1
+Mouth3
+  rotate: false
+  xy: 1690, 1263
+  size: 133, 59
+  orig: 133, 59
+  offset: 0, 0
+  index: -1
+Mouth4
+  rotate: false
+  xy: 1922, 1598
+  size: 119, 71
+  orig: 119, 71
+  offset: 0, 0
+  index: -1
+Mouth5
+  rotate: false
+  xy: 1950, 1993
+  size: 92, 53
+  orig: 92, 53
+  offset: 0, 0
+  index: -1
+Mouth6
+  rotate: false
+  xy: 1921, 1525
+  size: 104, 71
+  orig: 104, 71
+  offset: 0, 0
+  index: -1
+Mouth7
+  rotate: false
+  xy: 1921, 1419
+  size: 116, 48
+  orig: 116, 48
+  offset: 0, 0
+  index: -1
+Mouth8
+  rotate: false
+  xy: 1931, 967
+  size: 110, 43
+  orig: 110, 43
+  offset: 0, 0
+  index: -1
+Mouth9
+  rotate: false
+  xy: 1690, 1077
+  size: 107, 47
+  orig: 107, 47
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 1690, 1773
+  size: 258, 273
+  orig: 258, 273
+  offset: 0, 0
+  index: -1
+Sweat5
+  rotate: false
+  xy: 1690, 774
+  size: 146, 32
+  orig: 146, 32
+  offset: 0, 0
+  index: -1
+Sweat6
+  rotate: false
+  xy: 1825, 1240
+  size: 149, 38
+  orig: 149, 38
+  offset: 0, 0
+  index: -1
+
+pose_10274_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 2
+  size: 1407, 1457
+  orig: 1407, 1457
+  offset: 0, 0
+  index: -1
