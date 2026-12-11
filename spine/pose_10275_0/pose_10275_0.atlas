@@ -1,5 +1,5 @@
 
-pose_10275_0.png
+pose_10275_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -1476,7 +1476,7 @@ Tear8
   offset: 0, 0
   index: -1
 
-pose_10275_02.png
+pose_10275_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888

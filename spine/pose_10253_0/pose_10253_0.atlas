@@ -1,5 +1,5 @@
 
-pose_10253_0.png
+pose_10253_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -258,7 +258,7 @@ Sweat9
   offset: 0, 0
   index: -1
 
-pose_10253_02.png
+pose_10253_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888

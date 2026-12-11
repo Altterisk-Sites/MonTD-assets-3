@@ -1,5 +1,5 @@
 
-pose_10334_0.png
+pose_10334_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -1280,7 +1280,7 @@ Window
   offset: 0, 0
   index: -1
 
-pose_10334_02.png
+pose_10334_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888
